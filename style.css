@@ -1,0 +1,25 @@
+body {
+  background-color: whitesmoke;
+  font-family: arial;
+  margin: 0;
+  padding: 16px;
+}
+header {
+  background-color: skyblue;
+  text-align: center;
+}
+header a {
+  color: black;
+  text-decoration: none;
+}
+section {
+  backround-color: white;
+  padding: 16px;
+}
+h2 {
+  color: gray;
+}
+footer {
+  text-align: center;
+  font-size: 12px;
+}
