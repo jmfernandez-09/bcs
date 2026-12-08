@@ -23,3 +23,21 @@ footer {
   text-align: center;
   font-size: 12px;
 }
+.btn {
+    background-color: white;
+    color: #1a5cff;
+    padding: 8px 14px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 4px;
+}
+.btn-big {
+    background-color: #ffb703;
+    color: black;
+    padding: 12px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
