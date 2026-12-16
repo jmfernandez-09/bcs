@@ -20,9 +20,11 @@
 <section id="about">
   <h2>About Us</h2>
   <p>We are a friendly school in Angeles City. We teach with love and care.</p>
-  <a class="btn-big" href="about.html"> 
-    Learn more
-  </a>
+  <button class="btn-big" onclick="showMessage()" >
+    Enroll Now
+  </button>
+  <p id="message">
+  </p>
 </section>
 
 <section id="programs">
@@ -43,6 +45,11 @@
 <footer>
   <p>© 2026 Bright Future School. All rights reserved.</p>
 </footer>
-
+<script>
+function showMessage() {
+  document.getElementById("message").innerHTML = "Thank you! Please go to Admission page to enroll. We can't wait to meet your child! 🎉";
+  
+}
+</script>
 </body>
 </html>
