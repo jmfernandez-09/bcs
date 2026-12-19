@@ -1,0 +1,40 @@
+section {
+  background-color:navy;
+  height: 50vh;
+  
+   
+}
+h1 {
+  color: White;
+}
+a {
+  color: white;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 3px solid white;
+}
+
+h2 {
+  text-align: center;
+  color: white;
+}
+p {
+  text-align: center;
+  color: lightgrey;
+}
+a {
+  text-align: center;
+  color: white;
+  border-radius: 16px;
+  backround: hwb(0 100% 0%);
+
+}
+.Hero {
+  text-align: center;
+  padding: 32px;
+  
+}
